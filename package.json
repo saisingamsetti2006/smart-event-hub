@@ -1,0 +1,14 @@
+{
+  "name": "smart-event-hub",
+  "version": "1.0.0",
+  "description": "Smart Event Hub - Full-stack MERN College Event Management Platform",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "seed": "npm --prefix backend run seed",
+    "test": "npm --prefix backend test",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev"
+  },
+  "author": "Smart Event Hub Engineering",
+  "license": "ISC"
+}
